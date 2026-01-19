@@ -1,0 +1,17 @@
+body{
+    background-color: #7694ff;
+}
+
+title{
+    color: #cd87ff;
+    font-size: large;
+    font-weight: bolder;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+welcome-section{
+    color: #5dceff;
+    font-size: medium;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
